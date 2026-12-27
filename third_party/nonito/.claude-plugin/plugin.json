@@ -1,0 +1,23 @@
+{
+  "name": "nonito",
+  "version": "1.0.0",
+  "description": "Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://nonito.io",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "nonito",
+    "whatsapp",
+    "sms",
+    "email-marketing",
+    "ecommerce",
+    "shopify",
+    "mcp"
+  ],
+  "displayName": "Nonito",
+  "mcpServers": "./mcp.json"
+}

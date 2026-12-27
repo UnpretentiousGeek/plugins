@@ -1,0 +1,25 @@
+{
+  "name": "17track",
+  "version": "1.0.0",
+  "description": "Track a package by number and see its latest carrier scan, including the time and location when available.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.17track.net",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "17track",
+    "package-tracking",
+    "shipment",
+    "carrier",
+    "tracking",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "17TRACK",
+    "logo": "./assets/logo.png"
+  }
+}

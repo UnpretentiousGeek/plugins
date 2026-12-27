@@ -1,0 +1,27 @@
+{
+  "name": "luxury-escapes",
+  "version": "1.0.0",
+  "description": "Search Luxury Escapes hotel offers, compare pricing, ratings, and included amenities, and get links to book each offer on Luxury Escapes.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://luxuryescapes.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "luxury escapes",
+    "travel",
+    "hotels",
+    "hotel deals",
+    "holiday deals",
+    "resorts",
+    "trip planning",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Luxury Escapes",
+    "logo": "./assets/logo.png"
+  }
+}

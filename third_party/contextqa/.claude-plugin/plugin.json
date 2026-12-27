@@ -1,0 +1,26 @@
+{
+  "name": "contextqa",
+  "version": "1.0.0",
+  "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mcp.contextqa.com/docs",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "contextqa",
+    "testing",
+    "qa",
+    "test automation",
+    "end-to-end tests",
+    "api testing",
+    "test generation",
+    "regression",
+    "bug reproduction",
+    "mcp"
+  ],
+  "displayName": "ContextQA",
+  "mcpServers": "./mcp.json"
+}

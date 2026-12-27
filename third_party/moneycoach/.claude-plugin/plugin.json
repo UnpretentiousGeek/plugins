@@ -1,0 +1,23 @@
+{
+  "name": "moneycoach",
+  "version": "1.0.0",
+  "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://moneycoach.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "moneycoach",
+    "spending",
+    "bills",
+    "budgets",
+    "savings-goals",
+    "net-worth",
+    "mcp"
+  ],
+  "displayName": "MoneyCoach",
+  "mcpServers": "./mcp.json"
+}

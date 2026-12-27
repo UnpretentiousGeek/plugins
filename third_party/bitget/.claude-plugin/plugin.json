@@ -1,0 +1,23 @@
+{
+  "name": "bitget",
+  "version": "1.0.0",
+  "description": "Access real-time crypto and US stock market data from Bitget. Track spot and futures prices, candlestick charts, order books, funding rates, institutional ETF flows, whale signals, US stock financials, and market sentiment.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.bitget.com/activity-hub/agent-hub",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "bitget",
+    "crypto",
+    "stocks",
+    "market-data",
+    "etf",
+    "trading",
+    "finance"
+  ],
+  "displayName": "Bitget",
+  "mcpServers": "./mcp.json"
+}

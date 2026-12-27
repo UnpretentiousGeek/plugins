@@ -1,0 +1,37 @@
+{
+  "name": "hunter",
+  "version": "1.0.0",
+  "description": "Find and verify emails, discover companies, and save leads.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://hunter.io/agents.md",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "hunter",
+    "email finder",
+    "email verifier",
+    "domain search",
+    "prospecting",
+    "enrichment",
+    "leads",
+    "gtm",
+    "sales",
+    "mcp"
+  ],
+  "mcpServers": {
+    "hunter": {
+      "type": "http",
+      "url": "https://mcp.hunter.io/mcp",
+      "env_http_headers": {
+        "X-API-Key": "HUNTER_API_KEY"
+      }
+    }
+  },
+  "interface": {
+    "displayName": "Hunter",
+    "logo": "./assets/logo.png"
+  }
+}

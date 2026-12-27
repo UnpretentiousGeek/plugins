@@ -1,0 +1,30 @@
+{
+  "name": "adplug",
+  "version": "1.0.0",
+  "description": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://adplug.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "adplug",
+    "ppc",
+    "google ads",
+    "meta ads",
+    "linkedin ads",
+    "microsoft ads",
+    "campaigns",
+    "ad reporting",
+    "keyword research",
+    "ad library",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "AdPlug",
+    "logo": "./assets/logo.png"
+  }
+}

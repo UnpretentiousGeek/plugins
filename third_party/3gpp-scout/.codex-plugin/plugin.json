@@ -1,0 +1,27 @@
+{
+  "name": "3gpp-scout",
+  "version": "1.0.0",
+  "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://3gppscout.com/mcp/?src=cursor-marketplace",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "3gpp",
+    "5g",
+    "nr",
+    "lte",
+    "telecom",
+    "specifications",
+    "tdocs",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "3GPP Scout",
+    "logo": "./assets/logo.png"
+  }
+}

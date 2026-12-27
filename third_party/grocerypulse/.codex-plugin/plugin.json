@@ -1,0 +1,25 @@
+{
+  "name": "grocerypulse",
+  "version": "1.0.0",
+  "description": "Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://grocerypulse.ca",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "grocerypulse",
+    "groceries",
+    "grocery-prices",
+    "canada",
+    "shopping",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "GroceryPulse",
+    "logo": "./assets/logo.png"
+  }
+}

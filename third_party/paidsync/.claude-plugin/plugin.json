@@ -1,0 +1,27 @@
+{
+  "name": "paidsync",
+  "version": "1.0.1",
+  "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://paidsync.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "paidsync",
+    "paidsync.ai",
+    "paid ads",
+    "google ads",
+    "meta ads",
+    "linkedin ads",
+    "tiktok ads",
+    "microsoft ads",
+    "ad audits",
+    "google analytics",
+    "mcp"
+  ],
+  "displayName": "PaidSync.ai",
+  "mcpServers": "./mcp.json"
+}

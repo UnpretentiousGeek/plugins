@@ -1,0 +1,26 @@
+{
+  "name": "manner",
+  "version": "1.0.0",
+  "description": "Manner is the shared home for your small business's facts, contacts, tasks, skills, roles, and rules. Read your business knowledge, save tasks and notes, and check drafts against your rules and voice.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.usemanner.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "manner",
+    "small-business",
+    "knowledge-base",
+    "tasks",
+    "contacts",
+    "productivity",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Manner",
+    "logo": "./assets/logo.png"
+  }
+}

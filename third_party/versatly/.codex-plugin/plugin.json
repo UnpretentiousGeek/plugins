@@ -1,0 +1,25 @@
+{
+  "name": "versatly",
+  "version": "1.0.0",
+  "description": "Trustline Sign is e-signature for AI agents and people.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://trustline.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "versatly",
+    "trustline",
+    "e-signature",
+    "contracts",
+    "signing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Versatly",
+    "logo": "./assets/logo.svg"
+  }
+}

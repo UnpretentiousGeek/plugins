@@ -1,0 +1,28 @@
+{
+  "name": "linqsender",
+  "version": "1.0.0",
+  "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://linqsender.com/docs/agents",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "linqsender",
+    "linkedin",
+    "outreach",
+    "campaigns",
+    "replies",
+    "inbox",
+    "do-not-contact",
+    "sales",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "LinqSender",
+    "logo": "./assets/logo.png"
+  }
+}

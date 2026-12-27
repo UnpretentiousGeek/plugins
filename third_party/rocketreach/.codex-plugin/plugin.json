@@ -1,0 +1,30 @@
+{
+  "name": "rocketreach",
+  "version": "1.0.0",
+  "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://rocketreach.co",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "rocketreach",
+    "prospecting",
+    "contact data",
+    "email finder",
+    "email verification",
+    "company data",
+    "buyer signals",
+    "sales",
+    "recruiting",
+    "enrichment",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "RocketReach",
+    "logo": "./assets/logo.svg"
+  }
+}

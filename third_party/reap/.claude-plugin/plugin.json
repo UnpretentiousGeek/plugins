@@ -1,0 +1,26 @@
+{
+  "name": "reap",
+  "version": "1.0.0",
+  "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.reap.video/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "reap",
+    "reap ai",
+    "video clipping",
+    "captions",
+    "dubbing",
+    "reframe",
+    "shorts",
+    "social media",
+    "video",
+    "mcp"
+  ],
+  "displayName": "reap",
+  "mcpServers": "./mcp.json"
+}

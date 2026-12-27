@@ -1,0 +1,33 @@
+{
+  "name": "similarweb",
+  "version": "1.0.0",
+  "description": "Analyze website traffic, audiences, and competitors.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.similarweb.com/api-v5/similarweb-mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "similarweb",
+    "traffic",
+    "analytics",
+    "competitive-intelligence",
+    "audience",
+    "mcp"
+  ],
+  "mcpServers": {
+    "similarweb": {
+      "type": "http",
+      "url": "https://mcp.similarweb.com",
+      "env_http_headers": {
+        "api-key": "SIMILARWEB_API_KEY"
+      }
+    }
+  },
+  "interface": {
+    "displayName": "Similarweb",
+    "logo": "./assets/logo.png"
+  }
+}

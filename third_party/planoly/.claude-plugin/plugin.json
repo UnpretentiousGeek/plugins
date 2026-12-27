@@ -1,0 +1,26 @@
+{
+  "name": "planoly",
+  "version": "1.0.0",
+  "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://github.com/Planoly/planoly-mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "planoly",
+    "social media",
+    "scheduling",
+    "instagram",
+    "tiktok",
+    "pinterest",
+    "content calendar",
+    "analytics",
+    "inbox",
+    "mcp"
+  ],
+  "displayName": "Planoly",
+  "mcpServers": "./mcp.json"
+}

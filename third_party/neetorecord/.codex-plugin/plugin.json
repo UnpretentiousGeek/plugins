@@ -1,0 +1,25 @@
+{
+  "name": "neetorecord",
+  "version": "1.0.0",
+  "description": "Find the moment something was said, summarize recordings without watching them, and organize your library by asking your AI assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetorecord/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetorecord",
+    "neeto",
+    "video",
+    "screen-recording",
+    "transcripts",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "NeetoRecord",
+    "logo": "./assets/logo.png"
+  }
+}

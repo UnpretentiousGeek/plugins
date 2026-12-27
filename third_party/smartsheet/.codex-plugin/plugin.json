@@ -1,0 +1,31 @@
+{
+  "name": "smartsheet",
+  "version": "1.0.0",
+  "description": "Query and update sheets, rows, and workspaces.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "smartsheet",
+    "sheets",
+    "project-management",
+    "work-management",
+    "rows",
+    "mcp"
+  ],
+  "mcpServers": {
+    "smartsheet": {
+      "type": "http",
+      "url": "https://mcp.smartsheet.com",
+      "bearer_token_env_var": "SMARTSHEET_API_TOKEN"
+    }
+  },
+  "interface": {
+    "displayName": "Smartsheet",
+    "logo": "./assets/logo.png"
+  }
+}

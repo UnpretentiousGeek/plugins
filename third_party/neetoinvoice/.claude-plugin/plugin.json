@@ -1,0 +1,23 @@
+{
+  "name": "neetoinvoice",
+  "version": "1.0.0",
+  "description": "Log hours, check unbilled time, and create invoices for your clients by asking your AI assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetoinvoice/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetoinvoice",
+    "neeto",
+    "invoicing",
+    "billing",
+    "time-tracking",
+    "finance",
+    "mcp"
+  ],
+  "displayName": "NeetoInvoice",
+  "mcpServers": "./mcp.json"
+}

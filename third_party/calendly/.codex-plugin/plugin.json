@@ -1,0 +1,25 @@
+{
+  "name": "calendly",
+  "version": "1.0.0",
+  "description": "Check availability and book, cancel, or reschedule.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developer.calendly.com/calendly-mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "calendly",
+    "scheduling",
+    "calendar",
+    "meetings",
+    "availability",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Calendly",
+    "logo": "./assets/logo.png"
+  }
+}

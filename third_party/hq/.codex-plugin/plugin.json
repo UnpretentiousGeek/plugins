@@ -1,0 +1,31 @@
+{
+  "name": "hq",
+  "version": "1.0.0",
+  "description": "Read and capture company knowledge, projects, policies, files, and skills, message teammates and bots, and call governed integrations in HQ by Indigo.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.hq.computer/hq-in-chat/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "hq",
+    "indigo",
+    "hqforwork",
+    "company brain",
+    "knowledge",
+    "projects",
+    "skills",
+    "policies",
+    "secrets",
+    "integrations",
+    "bots",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "HQ",
+    "logo": "./assets/logo.png"
+  }
+}

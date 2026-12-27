@@ -1,0 +1,24 @@
+{
+  "name": "oneup",
+  "version": "1.0.0",
+  "description": "OneUp is a social media scheduling tool.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.oneupapp.io",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "oneup",
+    "social-media",
+    "scheduling",
+    "posts",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "OneUp",
+    "logo": "./assets/logo.svg"
+  }
+}

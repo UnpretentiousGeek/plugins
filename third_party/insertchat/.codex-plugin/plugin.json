@@ -1,0 +1,28 @@
+{
+  "name": "insertchat",
+  "version": "1.0.0",
+  "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://insertchat.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "insertchat",
+    "ai receptionist",
+    "ai chatbot",
+    "shared inbox",
+    "customer support",
+    "leads",
+    "reports",
+    "knowledge base",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "InsertChat",
+    "logo": "./assets/logo.png"
+  }
+}

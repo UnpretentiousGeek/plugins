@@ -1,0 +1,25 @@
+{
+  "name": "parrotnotes",
+  "version": "1.0.0",
+  "description": "Search and summarize your ParrotNotes meeting notes. Ask what a client committed to, pull action items from your latest site visit or client meeting, find every note under a label, or save a summary back to the note.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://parrotnotes.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "parrotnotes",
+    "meetings",
+    "notes",
+    "summaries",
+    "action-items",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "ParrotNotes",
+    "logo": "./assets/logo.png"
+  }
+}

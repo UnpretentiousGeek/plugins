@@ -1,0 +1,24 @@
+{
+  "name": "gamma",
+  "version": "1.0.0",
+  "description": "Generate presentations, documents, and webpages.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developers.gamma.app/mcp/gamma-mcp-server.md",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "gamma",
+    "presentations",
+    "slides",
+    "documents",
+    "webpages",
+    "design",
+    "export",
+    "mcp"
+  ],
+  "displayName": "Gamma",
+  "mcpServers": "./mcp.json"
+}

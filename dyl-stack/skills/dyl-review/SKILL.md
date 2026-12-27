@@ -12,6 +12,8 @@ color: blue
 
 # Dyl review
 
+On Codex or Claude Code, apply [marketplace dispatch](../dyl-mode/references/marketplace-dispatch.md) before selecting tools or models.
+
 Produce a draft PR review the human can paste. This is the one review: thermos and Bugbot run inside it at deep depth, never as separate steps.
 
 Input: one or more PR links or numbers. Multiple PRs get one review block each.

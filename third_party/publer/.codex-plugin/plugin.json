@@ -1,0 +1,32 @@
+{
+  "name": "publer",
+  "version": "1.0.0",
+  "description": "Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://publer.com/help/en/article/how-to-set-up-and-use-publers-mcp-server-14orlq0/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "publer",
+    "social media",
+    "scheduling",
+    "posts",
+    "content calendar",
+    "analytics",
+    "competitors",
+    "media library",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "tiktok",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Publer",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "magic-hour",
+  "version": "1.0.0",
+  "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://magichour.ai/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "magic hour",
+    "ai video",
+    "image generation",
+    "image editing",
+    "image to video",
+    "face swap",
+    "lip sync",
+    "video translation",
+    "music generation",
+    "text to speech",
+    "mcp"
+  ],
+  "displayName": "Magic Hour",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "faceless-video",
+  "version": "1.0.0",
+  "description": "Create a faceless channel that writes, edits, and posts faceless videos on autopilot, directly from Grok.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://faceless.video",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "faceless-video",
+    "video",
+    "social-media",
+    "content-creation",
+    "automation",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Faceless.video",
+    "logo": "./assets/logo.png"
+  }
+}

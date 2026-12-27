@@ -1,0 +1,24 @@
+{
+  "name": "sinea",
+  "version": "1.0.0",
+  "description": "Sinea helps university students plan study sessions, find course material, practise past exam questions and review mistakes with spaced repetition.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sinea.se",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sinea",
+    "study",
+    "education",
+    "exams",
+    "spaced-repetition"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Sinea",
+    "logo": "./assets/logo.png"
+  }
+}

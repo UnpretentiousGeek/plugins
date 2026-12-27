@@ -1,0 +1,22 @@
+{
+  "name": "checkmyads",
+  "version": "1.0.0",
+  "description": "Audit Google Ads accounts, find wasted spend and make changes from chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://checkmyads.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "checkmyads",
+    "google-ads",
+    "ppc",
+    "advertising",
+    "audit",
+    "mcp"
+  ],
+  "displayName": "CheckMyAds",
+  "mcpServers": "./mcp.json"
+}

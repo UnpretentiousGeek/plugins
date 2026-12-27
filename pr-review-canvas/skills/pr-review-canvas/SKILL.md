@@ -10,6 +10,8 @@ description: >-
 
 # PR Review Canvas
 
+On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) in place of the canvas prerequisites.
+
 Build a canvas that presents a PR diff reorganized for reviewer comprehension — not in file-tree order.
 
 ## Prerequisites

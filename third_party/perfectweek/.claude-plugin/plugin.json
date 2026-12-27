@@ -1,0 +1,22 @@
+{
+  "name": "perfectweek",
+  "version": "1.0.0",
+  "description": "Connect your Perfect Week OS to manage quarterly goals, projects, Definition of Done outcomes, Top 3 daily tasks, habits, daily notes, resources, and your Harada Grid - plus run guided daily briefs and weekly reviews from chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://perfectweek.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "perfectweek",
+    "goals",
+    "tasks",
+    "habits",
+    "productivity",
+    "mcp"
+  ],
+  "displayName": "PerfectWeek",
+  "mcpServers": "./mcp.json"
+}
