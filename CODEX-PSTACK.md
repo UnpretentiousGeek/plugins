@@ -20,6 +20,6 @@ Start a fresh session and run `/pstack:poteto-mode`. Claude Code uses the signed
 
 ## Updates
 
-Merge `upstream/main` from `cursor/plugins` to update pstack and the other Cursor plugins. When Cursor changes the pstack version, use the same version in both marketplace plugin manifests.
+Merge `upstream/main` from `cursor/plugins` to update pstack and the other Cursor plugins. Then run `node scripts/generate-marketplace-manifests.mjs`, which copies the pstack version into both marketplace manifests and rebuilds [the other plugins' manifests](CLAUDE-CODEX.md#update-from-cursor).
 
 Refresh the marketplace with `codex plugin marketplace upgrade cursor-pstack-codex` or `claude plugin marketplace update unpretentiousgeek-plugins`. If the previous 1.16.0 plugin remains installed, remove it and install pstack again from the refreshed marketplace.

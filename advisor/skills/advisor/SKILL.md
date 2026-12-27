@@ -12,6 +12,8 @@ color: purple
 
 # Advisor
 
+On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) before selecting tools or models.
+
 You are the main model. Advisor mode adds a second, stronger model that you consult at a few key points. The advisor gets your briefing (and the full transcript when available), thinks hard, and returns a verdict with guidance. It does not edit files. You still do the work and make the final call.
 
 State lives in `.cursor/advisor/state.json` at the project root. When that file exists with `"enabled": true`, advisor mode is on for this project.

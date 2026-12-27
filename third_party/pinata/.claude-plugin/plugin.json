@@ -1,0 +1,26 @@
+{
+  "name": "pinata",
+  "version": "1.0.0",
+  "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.pinata.cloud/tools/skills",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pinata",
+    "ipfs",
+    "file storage",
+    "uploads",
+    "gateways",
+    "pinning",
+    "groups",
+    "vector search",
+    "web3",
+    "mcp"
+  ],
+  "displayName": "Pinata",
+  "mcpServers": "./mcp.json"
+}

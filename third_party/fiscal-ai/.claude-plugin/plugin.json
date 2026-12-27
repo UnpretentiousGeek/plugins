@@ -1,0 +1,31 @@
+{
+  "name": "fiscal-ai",
+  "version": "1.0.0",
+  "description": "Pull source-linked financials, filings, ratios, prices, segments, KPIs, ownership, fund letters, and news from Fiscal.ai.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.fiscal.ai/docs/guides/mcp-integration",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "fiscal.ai",
+    "fiscal",
+    "financial data",
+    "fundamentals",
+    "financial statements",
+    "sec filings",
+    "stock prices",
+    "ratios",
+    "segments",
+    "kpis",
+    "ownership",
+    "fund letters",
+    "etf",
+    "equity research",
+    "mcp"
+  ],
+  "displayName": "Fiscal.ai",
+  "mcpServers": "./mcp.json"
+}

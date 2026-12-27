@@ -1,0 +1,28 @@
+{
+  "name": "glassnode",
+  "version": "1.0.0",
+  "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://glassnode.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "glassnode",
+    "crypto",
+    "on-chain",
+    "market data",
+    "metrics",
+    "bitcoin",
+    "ethereum",
+    "analytics",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Glassnode",
+    "logo": "./assets/logo.png"
+  }
+}

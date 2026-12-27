@@ -12,6 +12,8 @@ color: blue
 
 # Dyl ready PR
 
+On Codex or Claude Code, apply [marketplace dispatch](../dyl-mode/references/marketplace-dispatch.md) before selecting tools or models.
+
 Strict sequence to get **one** PR merge-ready.
 
 **Requires** `pstack`, `cursor-team-kit`, and `thermos`. Check first with [../dyl-mode/references/requirements.md](../dyl-mode/references/requirements.md). Missing → stop and tell the user to run `/add-plugin <name>`.

@@ -1,0 +1,24 @@
+{
+  "name": "fyn",
+  "version": "1.0.0",
+  "description": "Read-only personal finance for AI agents: budgets, receipts, net worth, and bills.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://fyn.fyi",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "fyn",
+    "personal-finance",
+    "budgets",
+    "receipts",
+    "net-worth",
+    "bills",
+    "subscriptions",
+    "mcp"
+  ],
+  "displayName": "FYN",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "easypdf",
+  "version": "1.0.0",
+  "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.easypdf.fr",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "easypdf",
+    "pdf",
+    "pdf editor",
+    "compress pdf",
+    "merge pdf",
+    "split pdf",
+    "translate pdf",
+    "convert pdf",
+    "pdf to word",
+    "protect pdf",
+    "mcp"
+  ],
+  "displayName": "easyPDF",
+  "mcpServers": "./mcp.json"
+}

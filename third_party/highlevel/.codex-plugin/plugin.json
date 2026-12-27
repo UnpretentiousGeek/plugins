@@ -1,0 +1,31 @@
+{
+  "name": "highlevel",
+  "version": "1.1.0",
+  "description": "Work with contacts, conversations, opportunities, calendars, and payments.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://help.leadconnectorhq.com/support/solutions/articles/155000008185",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "highlevel",
+    "gohighlevel",
+    "leadconnector",
+    "crm",
+    "contacts",
+    "conversations",
+    "opportunities",
+    "pipelines",
+    "calendars",
+    "appointments",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "HighLevel",
+    "logo": "./assets/logo.png"
+  }
+}

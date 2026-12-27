@@ -1,0 +1,22 @@
+{
+  "name": "noticed",
+  "version": "1.0.0",
+  "description": "noticed brings together who you know, your relationship history, and who on your team can make an introduction.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://noticed.so/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "noticed",
+    "networking",
+    "relationships",
+    "introductions",
+    "crm",
+    "mcp"
+  ],
+  "displayName": "noticed",
+  "mcpServers": "./mcp.json"
+}

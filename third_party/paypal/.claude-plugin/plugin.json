@@ -1,0 +1,26 @@
+{
+  "name": "paypal",
+  "version": "1.0.0",
+  "description": "Work with invoices, orders, refunds, subscriptions, disputes, and transactions in PayPal.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developer.paypal.com/ai-tools/mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "paypal",
+    "payments",
+    "invoices",
+    "orders",
+    "refunds",
+    "subscriptions",
+    "disputes",
+    "transactions",
+    "commerce",
+    "mcp"
+  ],
+  "displayName": "PayPal",
+  "mcpServers": "./mcp.json"
+}

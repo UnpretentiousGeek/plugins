@@ -1,0 +1,24 @@
+{
+  "name": "todev",
+  "version": "1.0.0",
+  "description": "ToDev is a planner for freelancers. Ask what's due today, add and move tasks, manage projects and clients, and record invoices and expenses. It never deletes anything, and it works on every ToDev plan, the free one included.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.todevlist.com/connector/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "todev",
+    "freelancers",
+    "tasks",
+    "projects",
+    "clients",
+    "invoices",
+    "planner",
+    "mcp"
+  ],
+  "displayName": "ToDev",
+  "mcpServers": "./mcp.json"
+}

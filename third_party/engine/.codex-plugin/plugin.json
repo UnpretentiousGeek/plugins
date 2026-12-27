@@ -1,0 +1,29 @@
+{
+  "name": "engine",
+  "version": "1.0.0",
+  "description": "Search and book hotels, shorten or cancel stays, and check support cases in Engine.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mcp.engine.com/docs/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "engine",
+    "hotel engine",
+    "business travel",
+    "corporate travel",
+    "hotels",
+    "lodging",
+    "booking",
+    "travel management",
+    "support",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Engine",
+    "logo": "./assets/logo.png"
+  }
+}

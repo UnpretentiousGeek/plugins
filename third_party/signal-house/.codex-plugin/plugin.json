@@ -1,0 +1,29 @@
+{
+  "name": "signal-house",
+  "version": "1.0.0",
+  "description": "Send and track SMS and MMS, buy and release phone numbers, register and appeal 10DLC brands and campaigns, and check wallet spend in Signal House.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://app2.signalhouse.io/docs/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "signal house",
+    "sms",
+    "mms",
+    "10dlc",
+    "brand registration",
+    "campaigns",
+    "phone numbers",
+    "business texting",
+    "messaging",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Signal House",
+    "logo": "./assets/logo.png"
+  }
+}

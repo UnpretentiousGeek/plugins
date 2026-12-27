@@ -1,0 +1,26 @@
+{
+  "name": "neetochat",
+  "version": "1.0.0",
+  "description": "Reply to conversations, look up contacts, and pull support reports by asking your AI assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetochat/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetochat",
+    "neeto",
+    "live-chat",
+    "support",
+    "messaging",
+    "contacts",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "NeetoChat",
+    "logo": "./assets/logo.png"
+  }
+}

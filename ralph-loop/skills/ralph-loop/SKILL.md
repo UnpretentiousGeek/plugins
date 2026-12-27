@@ -5,6 +5,8 @@ description: Start a Ralph Loop for iterative self-referential development. Use 
 
 # Ralph Loop
 
+On Codex, the loop continues only after the user trusts this plugin's hooks in `/hooks`. Tell them before starting. On Codex and Claude Code, the hook needs `jq` on `PATH`. Keep the state in `.cursor/ralph/` on every host.
+
 ## Trigger
 
 The user wants to start a Ralph loop. An iterative development loop where the same prompt is fed back after every turn, and the agent sees its own previous work each iteration.

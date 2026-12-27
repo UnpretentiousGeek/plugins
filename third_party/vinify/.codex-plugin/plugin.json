@@ -1,0 +1,25 @@
+{
+  "name": "vinify",
+  "version": "1.0.0",
+  "description": "Manage your restaurant wine list or private wine cellar in plain language: search stock, add wines from invoices, update prices and log tasting notes.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://vinify.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "vinify",
+    "wine",
+    "cellar",
+    "inventory",
+    "restaurants",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Vinify AS",
+    "logo": "./assets/logo.png"
+  }
+}

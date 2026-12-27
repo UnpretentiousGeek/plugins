@@ -1,0 +1,27 @@
+{
+  "name": "stack-overflow",
+  "version": "1.0.0",
+  "description": "Search your company's Stack Overflow Internal knowledge base and read the full answers, with links back to each source.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://support.stackinternal.com/support/solutions/articles/22000295773-mcp-server-overview",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "stack overflow",
+    "stack internal",
+    "knowledge base",
+    "q&a",
+    "internal docs",
+    "search",
+    "developer knowledge",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Stack Overflow",
+    "logo": "./assets/logo.png"
+  }
+}

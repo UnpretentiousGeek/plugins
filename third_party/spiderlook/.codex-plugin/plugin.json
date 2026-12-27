@@ -1,0 +1,26 @@
+{
+  "name": "spiderlook",
+  "version": "1.0.0",
+  "description": "Research rivals using your Spiderlook projects, stored posts, ads, website evidence, metrics, signals, and sales battlecards.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://spiderlook.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "spiderlook",
+    "competitive-intelligence",
+    "competitors",
+    "battlecards",
+    "ads",
+    "sales",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Spiderlook",
+    "logo": "./assets/logo.png"
+  }
+}

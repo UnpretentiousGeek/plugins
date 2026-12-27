@@ -1,0 +1,26 @@
+{
+  "name": "the-drive-ai",
+  "version": "1.0.0",
+  "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://thedrive.ai/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "the drive ai",
+    "file management",
+    "google drive",
+    "onedrive",
+    "sharepoint",
+    "dropbox",
+    "document search",
+    "file sharing",
+    "file requests",
+    "mcp"
+  ],
+  "displayName": "The Drive AI",
+  "mcpServers": "./mcp.json"
+}

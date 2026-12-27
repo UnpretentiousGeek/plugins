@@ -1,0 +1,28 @@
+{
+  "name": "newegg",
+  "version": "1.0.0",
+  "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.newegg.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "newegg",
+    "shopping",
+    "products",
+    "deals",
+    "computer hardware",
+    "electronics",
+    "pc parts",
+    "prices",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Newegg",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "cobl",
+  "version": "1.0.0",
+  "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://cobl.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "cobl",
+    "rfp",
+    "tenders",
+    "proposals",
+    "sales agent",
+    "deals",
+    "crm",
+    "bids",
+    "sales",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Cobl",
+    "logo": "./assets/logo.png"
+  }
+}

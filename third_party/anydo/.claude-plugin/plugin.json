@@ -1,0 +1,26 @@
+{
+  "name": "anydo",
+  "version": "1.0.0",
+  "description": "Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://support.any.do/en/articles/15505097-any-do-mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "any.do",
+    "anydo",
+    "tasks",
+    "to-do",
+    "reminders",
+    "calendar",
+    "lists",
+    "boards",
+    "productivity",
+    "mcp"
+  ],
+  "displayName": "Any.do",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "profound",
+  "version": "1.0.0",
+  "description": "Track AI visibility, sentiment, and citations.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.tryprofound.com/mcp/overview",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "profound",
+    "mcp",
+    "aeo",
+    "visibility",
+    "citations",
+    "sentiment",
+    "agents",
+    "analytics"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Profound",
+    "logo": "./assets/logo.png"
+  }
+}

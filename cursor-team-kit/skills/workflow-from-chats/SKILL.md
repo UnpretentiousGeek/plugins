@@ -5,6 +5,8 @@ description: Extract durable working preferences from recent Cursor chats and co
 
 # Workflow From Chats
 
+On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) before reading transcripts.
+
 Infer durable working preferences from recent chats. Do not summarize chats; extract reusable workflow guidance.
 
 ## Scope

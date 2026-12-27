@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Thermos
 
+On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) before selecting tools or models.
+
 Run the two thermo review passes as async background subagents in parallel, then synthesize their results.
 
 ## Workflow

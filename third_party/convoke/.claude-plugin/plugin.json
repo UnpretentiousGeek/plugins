@@ -1,0 +1,22 @@
+{
+  "name": "convoke",
+  "version": "1.0.0",
+  "description": "Convoke gives your agent access to an up-to-date biopharma intelligence database of drug development programs, their clinical trials and upcoming catalysts.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://platform.convoke.bio/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "convoke",
+    "biopharma",
+    "drug-development",
+    "clinical-trials",
+    "catalysts",
+    "mcp"
+  ],
+  "displayName": "Convoke",
+  "mcpServers": "./mcp.json"
+}

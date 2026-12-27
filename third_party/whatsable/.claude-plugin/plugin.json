@@ -1,0 +1,25 @@
+{
+  "name": "whatsable",
+  "version": "1.0.0",
+  "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.whatsable.app/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "whatsable",
+    "whatsapp",
+    "whatsapp business",
+    "messaging",
+    "templates",
+    "broadcasts",
+    "inbox",
+    "ai agents",
+    "mcp"
+  ],
+  "displayName": "Whatsable",
+  "mcpServers": "./mcp.json"
+}

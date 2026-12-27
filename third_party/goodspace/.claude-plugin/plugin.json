@@ -1,0 +1,22 @@
+{
+  "name": "goodspace",
+  "version": "1.0.0",
+  "description": "Find people to hire or sell to: candidates and people at companies in one search, mainly in India. Results never include contact details; an email, mobile or resume is revealed only after you agree to the credit price, using your company's GoodSpace credits. Hiring teams can also see their own job mandates and applicants.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://goodspace.ai/orbit",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "goodspace",
+    "recruiting",
+    "hiring",
+    "candidates",
+    "sales",
+    "mcp"
+  ],
+  "displayName": "GoodSpace",
+  "mcpServers": "./mcp.json"
+}

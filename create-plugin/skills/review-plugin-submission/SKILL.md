@@ -5,6 +5,8 @@ description: Audit a Cursor plugin for marketplace readiness. Use when validatin
 
 # Review plugin submission
 
+On Codex or Claude Code, apply [marketplace dispatch](../create-plugin-scaffold/references/marketplace-dispatch.md) before checking manifests and paths.
+
 ## Trigger
 
 A plugin is implemented and needs a final quality check before submission or release.

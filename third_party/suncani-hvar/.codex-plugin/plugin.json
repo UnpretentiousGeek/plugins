@@ -1,0 +1,25 @@
+{
+  "name": "suncani-hvar",
+  "version": "1.0.0",
+  "description": "Search Sunčani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.suncanihvar.com/ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "suncani-hvar",
+    "hotels",
+    "hvar",
+    "croatia",
+    "travel",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Sunčani Hvar",
+    "logo": "./assets/logo.png"
+  }
+}

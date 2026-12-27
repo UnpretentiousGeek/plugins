@@ -1,0 +1,30 @@
+{
+  "name": "folk",
+  "version": "1.0.0",
+  "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developer.folk.app/mcp/overview",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "folk",
+    "crm",
+    "relationships",
+    "contacts",
+    "people",
+    "companies",
+    "deals",
+    "pipeline",
+    "campaigns",
+    "enrichment",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "folk",
+    "logo": "./assets/logo.png"
+  }
+}

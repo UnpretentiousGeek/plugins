@@ -1,0 +1,22 @@
+{
+  "name": "morel",
+  "version": "1.0.0",
+  "description": "Morel is a social food app (morel.app).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://morel.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "morel",
+    "restaurants",
+    "food",
+    "dishes",
+    "dining",
+    "mcp"
+  ],
+  "displayName": "Morel",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "axiom",
+  "version": "1.0.0",
+  "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://axiom.co/docs/console/intelligence/mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "axiom",
+    "observability",
+    "logs",
+    "traces",
+    "metrics",
+    "apl",
+    "service map",
+    "monitoring",
+    "alerts",
+    "dashboards",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Axiom",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "interactive-brokers",
+  "version": "1.0.0",
+  "description": "Review positions, balances, P&L, and draft trade instructions.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "interactive brokers",
+    "ibkr",
+    "brokerage",
+    "trading",
+    "portfolio",
+    "positions",
+    "market data",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Interactive Brokers",
+    "logo": "./assets/logo.png"
+  }
+}

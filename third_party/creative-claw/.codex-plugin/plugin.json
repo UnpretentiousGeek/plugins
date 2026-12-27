@@ -1,0 +1,30 @@
+{
+  "name": "creative-claw",
+  "version": "1.0.0",
+  "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://creativeclaw.co",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "creative claw",
+    "image generation",
+    "video generation",
+    "text to speech",
+    "voice cloning",
+    "video editing",
+    "branding",
+    "characters",
+    "assets",
+    "ai media",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Creative Claw",
+    "logo": "./assets/logo.png"
+  }
+}

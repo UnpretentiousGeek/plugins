@@ -1,0 +1,30 @@
+{
+  "name": "phrase",
+  "version": "1.0.0",
+  "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developers.phrase.com/en/mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "phrase",
+    "translation",
+    "localization",
+    "i18n",
+    "strings",
+    "tms",
+    "translation memory",
+    "term bases",
+    "quality evaluation",
+    "style guides",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Phrase",
+    "logo": "./assets/logo.png"
+  }
+}

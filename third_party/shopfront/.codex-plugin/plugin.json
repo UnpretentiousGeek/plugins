@@ -1,0 +1,26 @@
+{
+  "name": "shopfront",
+  "version": "1.0.0",
+  "description": "Search 20,000+ op shops, thrift, charity and vintage stores across Australia, New Zealand, the UK, the US and Canada. Check opening hours, find local markets and clothing swaps, plan a sourcing trail, and browse items from Shopfront sellers. Read-only, no account needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://shopfront.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "secondhand",
+    "vintage",
+    "thrift",
+    "shopping",
+    "stores",
+    "shopify",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Shopfront",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "freshbooks",
+  "version": "1.0.0",
+  "description": "Manage invoices, clients, expenses, bills, time tracking, and accounting reports.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/third_party/freshbooks",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "freshbooks",
+    "accounting",
+    "bookkeeping",
+    "invoices",
+    "expenses",
+    "time-tracking",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "FreshBooks",
+    "logo": "./assets/logo.png"
+  }
+}

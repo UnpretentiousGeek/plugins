@@ -1,0 +1,21 @@
+{
+  "name": "secondinbox",
+  "version": "1.0.0",
+  "description": "Give your AI assistant its own temporary email (temp mail). It creates disposable inboxes, waits for new emails and reads them to you.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://secondinbox.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "secondinbox",
+    "temp-mail",
+    "temporary-email",
+    "disposable-email",
+    "mcp"
+  ],
+  "displayName": "SecondInbox",
+  "mcpServers": "./mcp.json"
+}

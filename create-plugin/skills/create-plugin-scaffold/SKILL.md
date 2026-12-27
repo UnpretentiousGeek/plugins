@@ -5,6 +5,8 @@ description: Create a new Cursor plugin scaffold with a valid manifest, componen
 
 # Create plugin scaffold
 
+On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) before choosing a manifest or location.
+
 ## Trigger
 
 You need to create a new Cursor plugin from scratch and make it ready for local use or marketplace submission.

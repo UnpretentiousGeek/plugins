@@ -1,0 +1,29 @@
+{
+  "name": "acquisity",
+  "version": "1.0.0",
+  "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search, and CRM.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developer.acquisity.ai/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "acquisity",
+    "cold email",
+    "ai sdr",
+    "lead search",
+    "campaigns",
+    "crm",
+    "outreach",
+    "b2b",
+    "sales",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Acquisity",
+    "logo": "./assets/logo.png"
+  }
+}

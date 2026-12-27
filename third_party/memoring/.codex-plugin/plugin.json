@@ -1,0 +1,27 @@
+{
+  "name": "memoring",
+  "version": "1.0.0",
+  "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.memoring.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "memoring",
+    "recordings",
+    "meetings",
+    "transcripts",
+    "voice-memos",
+    "memory",
+    "notes",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "MemoRing",
+    "logo": "./assets/logo.png"
+  }
+}

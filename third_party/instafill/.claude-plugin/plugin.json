@@ -1,0 +1,23 @@
+{
+  "name": "instafill",
+  "version": "1.0.0",
+  "description": "Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://instafill.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "instafill",
+    "pdf",
+    "forms",
+    "form-filling",
+    "documents",
+    "paperwork",
+    "mcp"
+  ],
+  "displayName": "Instafill.ai",
+  "mcpServers": "./mcp.json"
+}

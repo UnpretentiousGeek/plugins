@@ -1,0 +1,25 @@
+{
+  "name": "daydream",
+  "version": "1.0.0",
+  "description": "Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://daydream.live",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "daydream",
+    "music",
+    "songs",
+    "stems",
+    "royalty-free",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Daydream",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "emailit",
+  "version": "1.0.0",
+  "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://emailit.com/docs/mcp/plugins-and-skills/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "emailit",
+    "email",
+    "transactional email",
+    "email marketing",
+    "campaigns",
+    "automations",
+    "contacts",
+    "deliverability",
+    "dmarc",
+    "webhooks",
+    "email verification",
+    "mcp"
+  ],
+  "displayName": "Emailit",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "facturadirecta",
+  "version": "1.0.0",
+  "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.facturadirecta.com/en/ia/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "facturadirecta",
+    "invoicing",
+    "accounting",
+    "invoices",
+    "estimates",
+    "expenses",
+    "payments",
+    "bank reconciliation",
+    "tax forms",
+    "spain",
+    "freelancers",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "FacturaDirecta",
+    "logo": "./assets/logo.svg"
+  }
+}

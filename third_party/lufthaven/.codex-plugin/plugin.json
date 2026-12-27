@@ -1,0 +1,26 @@
+{
+  "name": "lufthaven",
+  "version": "1.0.0",
+  "description": "Live flight status, airport security wait times, Starlink Wi-Fi checks, and Google Flights fare search.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://lufthaven.app",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "lufthaven",
+    "flights",
+    "flight-status",
+    "travel",
+    "airports",
+    "starlink",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Lufthaven",
+    "logo": "./assets/logo.png"
+  }
+}

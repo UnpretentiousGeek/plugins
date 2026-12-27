@@ -1,0 +1,27 @@
+{
+  "name": "veriacta",
+  "version": "1.0.0",
+  "description": "Get the official text of EU and national law, read from each government's own source, quoted in full with its citation.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://veriacta.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "veriacta",
+    "law",
+    "legislation",
+    "eu-law",
+    "tax",
+    "compliance",
+    "legal",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "VeriActa",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "keboola",
+  "version": "1.0.0",
+  "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://help.keboola.com/ai/mcp-server/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "keboola",
+    "data platform",
+    "etl",
+    "data pipelines",
+    "sql",
+    "transformations",
+    "flows",
+    "data apps",
+    "semantic models",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Keboola",
+    "logo": "./assets/logo.png"
+  }
+}

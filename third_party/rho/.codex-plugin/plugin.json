@@ -1,0 +1,31 @@
+{
+  "name": "rho",
+  "version": "1.0.0",
+  "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.rho.co",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "rho",
+    "business-banking",
+    "banking",
+    "accounts",
+    "transactions",
+    "statements",
+    "treasury",
+    "cards",
+    "bill-pay",
+    "invoicing",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Rho",
+    "logo": "./assets/logo.png"
+  }
+}

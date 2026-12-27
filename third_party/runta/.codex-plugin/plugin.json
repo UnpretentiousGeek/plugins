@@ -1,0 +1,29 @@
+{
+  "name": "runta",
+  "version": "1.0.0",
+  "description": "Create and run persistent agent runtimes, publish ports, and manage egress, checkpoints, and images in Runta.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://runta.com/docs/integrations/mcp/",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "runta",
+    "agent runtime",
+    "persistent runtime",
+    "sandbox",
+    "cloud computer",
+    "checkpoints",
+    "egress",
+    "ssh",
+    "vnc",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Runta",
+    "logo": "./assets/logo.png"
+  }
+}

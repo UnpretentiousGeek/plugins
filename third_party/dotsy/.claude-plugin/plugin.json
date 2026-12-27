@@ -1,0 +1,22 @@
+{
+  "name": "dotsy",
+  "version": "1.0.0",
+  "description": "Build and publish websites from chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://dotsy.ai",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dotsy",
+    "website-builder",
+    "websites",
+    "publishing",
+    "cms",
+    "mcp"
+  ],
+  "displayName": "Dotsy",
+  "mcpServers": "./mcp.json"
+}

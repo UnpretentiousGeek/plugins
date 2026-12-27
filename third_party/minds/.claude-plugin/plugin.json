@@ -1,0 +1,23 @@
+{
+  "name": "minds",
+  "version": "1.0.0",
+  "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getminds.ai/mcp/setup",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "minds",
+    "synthetic-audiences",
+    "studies",
+    "concept-testing",
+    "message-testing",
+    "segments",
+    "mcp"
+  ],
+  "displayName": "Minds",
+  "mcpServers": "./mcp.json"
+}

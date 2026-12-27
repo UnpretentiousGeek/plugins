@@ -1,0 +1,27 @@
+{
+  "name": "evaboot",
+  "version": "1.0.0",
+  "description": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to your CRM with Evaboot.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://evaboot.com/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "evaboot",
+    "linkedin",
+    "sales navigator",
+    "lead export",
+    "email finder",
+    "email verification",
+    "lead lists",
+    "recurring exports",
+    "crm",
+    "prospecting",
+    "mcp"
+  ],
+  "displayName": "Evaboot",
+  "mcpServers": "./mcp.json"
+}

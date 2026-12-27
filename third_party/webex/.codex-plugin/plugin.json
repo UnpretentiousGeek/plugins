@@ -1,0 +1,30 @@
+{
+  "name": "webex",
+  "version": "1.0.0",
+  "description": "Search and manage Webex meetings, summaries, transcripts, messages, files, call insights, and Vidcast videos through Cisco's Webex Suite MCP server.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.webex.com",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "webex",
+    "cisco",
+    "cisco webex",
+    "webex suite",
+    "meetings",
+    "messaging",
+    "calling",
+    "vidcast",
+    "transcripts",
+    "collaboration",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Webex",
+    "logo": "./assets/logo.png"
+  }
+}

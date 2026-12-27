@@ -1,0 +1,27 @@
+{
+  "name": "assemblyai",
+  "version": "1.0.0",
+  "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.assemblyai.com/docs/mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "assemblyai",
+    "transcription",
+    "speech to text",
+    "audio",
+    "speaker diarization",
+    "translation",
+    "summarization",
+    "pii redaction",
+    "content moderation",
+    "text to speech",
+    "mcp"
+  ],
+  "displayName": "AssemblyAI",
+  "mcpServers": "./mcp.json"
+}

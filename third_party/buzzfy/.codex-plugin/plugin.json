@@ -1,0 +1,30 @@
+{
+  "name": "buzzfy",
+  "version": "1.0.0",
+  "description": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Buzzfy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://buzzfy.co/mcp",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "buzzfy",
+    "instagram",
+    "social media",
+    "reels",
+    "analytics",
+    "comments",
+    "dms",
+    "publishing",
+    "content scheduling",
+    "youtube",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Buzzfy",
+    "logo": "./assets/logo.png"
+  }
+}

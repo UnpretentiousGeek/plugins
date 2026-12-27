@@ -1,0 +1,28 @@
+{
+  "name": "airtasker",
+  "version": "1.0.0",
+  "description": "Browse and post Airtasker tasks, review the offers on your tasks, hire a Tasker by accepting an offer, and look up user profiles.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://github.com/airtasker/airtasker-mcp-server",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "airtasker",
+    "marketplace",
+    "tasks",
+    "local services",
+    "errands",
+    "jobs",
+    "offers",
+    "hiring",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Airtasker",
+    "logo": "./assets/logo.svg"
+  }
+}

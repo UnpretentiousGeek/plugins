@@ -4,7 +4,10 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 
 ## Install pstack from this fork
 
-Both marketplaces install [Cursor pstack](pstack/) with the fork’s Codex model routing. See [installation and updates](CODEX-PSTACK.md). The Claude marketplace also includes `origin-apps`.
+Both marketplaces install [Cursor pstack](pstack/) with the fork’s Codex model routing. See [installation and updates](CODEX-PSTACK.md).
+## Install the other plugins on Claude Code or Codex
+
+The same marketplaces carry most of the plugins below. See [Cursor plugins for Claude Code and Codex](CLAUDE-CODEX.md).
 
 ## Plugins
 

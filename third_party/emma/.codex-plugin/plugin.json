@@ -1,0 +1,25 @@
+{
+  "name": "emma",
+  "version": "1.0.0",
+  "description": "Ask Emma about your accounts, spending, budgets, subscriptions and savings. Connect your Emma account to get read-only answers based on your financial data. Available with Emma Plus, Pro and Ultimate, including eligible free trials.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://emma-app.com/features/ai-integrations",
+  "repository": "https://github.com/UnpretentiousGeek/plugins",
+  "license": "MIT",
+  "keywords": [
+    "emma",
+    "personal-finance",
+    "budgeting",
+    "spending",
+    "savings",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Emma",
+    "logo": "./assets/logo.png"
+  }
+}
