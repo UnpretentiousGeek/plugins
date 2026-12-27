@@ -11,8 +11,6 @@ description: >-
 
 # Docs Canvas
 
-On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) in place of the canvas prerequisites.
-
 Build a canvas that presents documentation — architecture notes, API references, design docs, runbooks, or codebase walkthroughs — as an interactive, navigable surface rather than as a flat markdown file.
 
 > **Status:** placeholder. The skill structure is in place so the canvas

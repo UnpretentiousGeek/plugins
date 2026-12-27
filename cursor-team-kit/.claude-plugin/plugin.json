@@ -18,5 +18,9 @@
     "local-automation"
   ],
   "displayName": "Cursor Team Kit",
-  "hooks": "./hooks/marketplace-hooks.json"
+  "hooks": "./hooks/marketplace-hooks.json",
+  "agents": [
+    "./.claude-plugin/agents/ci-watcher.md",
+    "./agents/thermo-nuclear-code-quality-review.md"
+  ]
 }
