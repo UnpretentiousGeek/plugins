@@ -6,8 +6,6 @@ disable-model-invocation: true
 
 # Continual Learning
 
-On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) before selecting tools or models.
-
 Keep `AGENTS.md` current by delegating the memory update flow to one subagent.
 
 ## Trigger

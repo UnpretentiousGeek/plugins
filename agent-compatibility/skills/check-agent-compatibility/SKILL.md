@@ -5,8 +5,6 @@ description: Run the full repository compatibility pass: scanner score, startup 
 
 # Check agent compatibility
 
-On Codex or Claude Code, apply [marketplace dispatch](references/marketplace-dispatch.md) before selecting tools or models.
-
 ## Trigger
 
 Use when the user wants the full compatibility pass for a repo.

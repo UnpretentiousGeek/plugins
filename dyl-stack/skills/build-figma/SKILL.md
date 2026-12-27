@@ -8,8 +8,6 @@ color: magenta
 
 # Build Figma
 
-On Codex or Claude Code, apply [marketplace dispatch](../dyl-mode/references/marketplace-dispatch.md) before selecting tools or models.
-
 Orchestrator for Figma → production UI. It does **not** replace the skills below. Read each when that phase starts; do not restate them here.
 
 **Requires** `figma` (plugin and connected MCP) and `cursor-team-kit`. Check first with [../dyl-mode/references/requirements.md](../dyl-mode/references/requirements.md). Missing → stop and tell the user to run `/add-plugin <name>`.

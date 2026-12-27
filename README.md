@@ -4,10 +4,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 
 ## Install pstack from this fork
 
-Both marketplaces install [Cursor pstack](pstack/) with the fork’s Codex model routing. See [installation and updates](CODEX-PSTACK.md).
-## Install the other plugins on Claude Code or Codex
-
-The same marketplaces carry most of the plugins below. See [Cursor plugins for Claude Code and Codex](CLAUDE-CODEX.md).
+Both marketplaces install [Cursor pstack](pstack/) with the fork’s Codex model routing. See [installation and updates](CODEX-PSTACK.md). Both also carry [three Cursor Team Kit skills](marketplace/cursor-team-kit/) that pstack uses: `deslop`, `control-cli`, and `control-ui`.
 
 ## Plugins
 

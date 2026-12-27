@@ -228,8 +228,6 @@ A cloud `bc-`-prefixed agent ID is **not** a run ID. If you only have a run ID (
 
 ## Offering a Canvas
 
-On Codex or Claude Code there is no Cursor Canvas. Offer a self-contained HTML page instead.
-
 If the user's integration monitors, lists, or visualizes agents — dashboards of active runs, conversation replays, tool-call timelines — offer a Cursor Canvas to render it. If they accept, defer entirely to the `canvas` skill.
 
 ## What This Skill Doesn't Cover
