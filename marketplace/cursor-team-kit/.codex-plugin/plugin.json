@@ -1,7 +1,7 @@
 {
   "name": "cursor-team-kit",
   "version": "1.2.0",
-  "description": "Internal engineering team workflows for CI, code review, shipping, control-cli, control-ui, verify-this, test reliability, code cleanup, and work summaries. Designed to work without requiring third-party service integrations.",
+  "description": "The deslop, control-cli, and control-ui skills that pstack uses from Cursor Team Kit.",
   "author": {
     "name": "Eric Zakariasson"
   },
@@ -10,15 +10,12 @@
   "license": "MIT",
   "keywords": [
     "cursor-team-kit",
-    "ci",
-    "code-review",
-    "shipping",
-    "testing",
+    "pstack",
+    "code-cleanup",
     "verification",
     "local-automation"
   ],
   "skills": "./skills/",
-  "hooks": "./hooks/marketplace-hooks.json",
   "interface": {
     "displayName": "Cursor Team Kit",
     "logo": "./assets/avatar.png"

@@ -20,7 +20,7 @@
       "name": "cursor-team-kit",
       "source": {
         "source": "local",
-        "path": "./cursor-team-kit"
+        "path": "./marketplace/cursor-team-kit"
       },
       "policy": {
         "installation": "AVAILABLE",

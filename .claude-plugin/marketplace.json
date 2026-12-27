@@ -12,8 +12,8 @@
     },
     {
       "name": "cursor-team-kit",
-      "source": "./cursor-team-kit",
-      "description": "Cursor's CI, code review, shipping, and verification workflows, including the deslop, control-cli, and control-ui skills that pstack uses."
+      "source": "./marketplace/cursor-team-kit",
+      "description": "The deslop, control-cli, and control-ui skills that pstack uses from Cursor Team Kit."
     }
   ]
 }

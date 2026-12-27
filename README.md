@@ -4,7 +4,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 
 ## Install pstack from this fork
 
-Both marketplaces install [Cursor pstack](pstack/) with the fork’s Codex model routing. See [installation and updates](CODEX-PSTACK.md). Both also carry [Cursor Team Kit](cursor-team-kit/), which has the `deslop`, `control-cli`, and `control-ui` skills that pstack uses.
+Both marketplaces install [Cursor pstack](pstack/) with the fork’s Codex model routing. See [installation and updates](CODEX-PSTACK.md). Both also carry [three Cursor Team Kit skills](marketplace/cursor-team-kit/) that pstack uses: `deslop`, `control-cli`, and `control-ui`.
 
 ## Plugins
 
